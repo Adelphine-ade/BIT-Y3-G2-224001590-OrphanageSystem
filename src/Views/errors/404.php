@@ -1,0 +1,1 @@
+<?php require __DIR__.'/layout/header.php'; ?><div class="empty-state"><h1>Page not found</h1><p>The page you requested does not exist.</p><a class="btn primary" href="<?= e(url('dashboard')) ?>">Back to dashboard</a></div><?php require __DIR__.'/layout/footer.php'; ?>

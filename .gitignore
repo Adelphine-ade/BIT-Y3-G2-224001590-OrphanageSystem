@@ -1,0 +1,25 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config/local.php
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and runtime/cache files
+*.log
+/logs/
+/cache/
+/tmp/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Local database exports and backups
+*.sql.gz
+*.dump
+*.bak
