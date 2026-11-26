@@ -1,50 +1,200 @@
-# CareBridge – Orphanage Management System
+# 🌉 CareBridge – Orphanage Management System
 
-**Student:** Nishyirimbere Adelphine  
-**Registration Number:** 224001590  
-**Group:** 2  
-**Project:** Orphanage Management System
+<p align="center">
+  **A Web-Based Orphanage Management Solution**
+  
+  Built with PHP, MySQL, HTML, CSS and JavaScript
+</p>
 
-## 1. Project overview
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
 
-CareBridge is a PHP and MySQL web application for managing children, sponsors, donations and system user accounts in an orphanage. It includes authentication, role-based access, dashboard summaries, CRUD workflows, and asynchronous search using Fetch and JSON.
+---
 
-## 2. Technologies
+## 📌 1. Project Information
 
-- HTML5 and CSS3 (responsive layouts)
-- Vanilla JavaScript (DOM, events and Fetch API)
-- PHP (MVC-style controllers, models and views)
-- MySQL with PDO and prepared statements
-- JSON API endpoints
-- Apache through XAMPP
+| Detail | Description |
+|---|---|
+| **Project Name** | CareBridge – Orphanage Management System |
+| **Student** | Nishyirimbere Adelphine |
+| **Registration Number** | 224001590 |
+| **Group** | 2 |
+| **Project Type** | Web-Based Application |
+| **Backend** | PHP |
+| **Database** | MySQL |
 
-## 3. Requirements
+## 📖 2. Project Overview
 
-- XAMPP or equivalent PHP/MySQL environment
-- PHP 8.0+ with PDO and PDO MySQL extensions
-- MySQL 5.7+ or compatible MariaDB
-- Modern web browser
+CareBridge is a web-based Orphanage Management System developed to help simplify and improve the management of orphanage activities.
 
-## 4. Installation
+The application provides a centralised platform for managing children, sponsors, donations, and system user accounts. It includes authentication, role-based access control, dashboard summaries, and management workflows.
 
-1. Extract this project into `C:\xampp\htdocs\`.
-2. Start **Apache** and **MySQL** from the XAMPP Control Panel.
-3. Open `http://localhost/phpmyadmin/`.
-4. Import `database/schema.sql`, then import `database/seed.sql` if demonstration records are wanted. These are intended for a fresh setup; back up existing data before importing into an existing database.
-5. Open `config/database.php` and check the host, port, database name, username and password. The default local XAMPP values are host `127.0.0.1`, port `3306`, database `orphanage_system_db`, username `root`, and an empty password (change these if your local setup differs).
-6. Visit `http://localhost/BIT-Y3-G2-224001590-OrphanageManagementSystem/public/`. If the extracted folder has a different name, update the URL accordingly.
-7. Register the first account. The first registered account becomes the Main Administrator. Then log in.
+The system also uses asynchronous search functionality through the JavaScript Fetch API and PHP JSON endpoints, allowing users to search records without reloading the entire page.
 
-Do not publish real database credentials or passwords in a public repository.
+**The main goal** is to provide an organised, efficient, and secure way to manage important orphanage information.
 
-## 5. Project structure
+## ✨ 3. Key Features
+
+### 🔐 Authentication and User Management
+- User registration and login.
+- First registered account becomes the Main Administrator.
+- Secure password hashing and verification.
+- Session management and logout.
+- Role-based access control.
+- Administrator management of system accounts.
+
+### 📊 Dashboard
+- Overview of registered children.
+- Sponsor and donation summaries.
+- Donation totals and visual summaries.
+- Centralised access to system features.
+
+### 👧 Children Management
+- Register new children.
+- View children records.
+- Update existing information.
+- Delete records.
+- Search records dynamically.
+
+### 🤝 Sponsor Management
+- Register sponsors.
+- View and update sponsor information.
+- Delete sponsors subject to related-donation restrictions.
+- Search sponsors dynamically.
+
+### 💰 Donation Management
+- Record donations.
+- View donation records.
+- Update and delete donations.
+- Associate donations with sponsors and, where applicable, children.
+- Search donations dynamically.
+
+### ⚡ Asynchronous Search
+- Uses JavaScript Fetch API.
+- Communicates with PHP JSON endpoints.
+- Updates search results without a full page reload.
+
+## 🛠️ 4. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | DOM manipulation, events and asynchronous requests |
+| PHP | Backend application logic |
+| MySQL | Relational database management |
+| PDO | Secure database interaction |
+| JSON | Communication between frontend and backend |
+| Apache | Local web server |
+| XAMPP | Local development environment |
+| Git & GitHub | Version control and project hosting |
+
+## ⚙️ 5. System Requirements
+
+Before installing the application, ensure that you have:
+
+- XAMPP or an equivalent PHP/MySQL development environment.
+- PHP 8.0 or later.
+- PDO and PDO MySQL extensions enabled.
+- MySQL 5.7+ or compatible MariaDB.
+- A modern web browser.
+
+## 🚀 6. Installation and Setup
+
+Follow these steps to run CareBridge locally.
+
+**Step 1: Clone or download the repository**
+
+Open your terminal and run:
+
+```bash
+git clone https://github.com/Adelphine-ade/BIT-Y3-G2-224001590-OrphanageSystem.git
+```
+
+Alternatively, download the repository as a ZIP file and extract it.
+
+**Step 2: Move the project**
+
+Place the extracted project folder inside:
 
 ```text
-BIT-Y3-G2-224001590-OrphanageManagementSystem/
-├── config/database.php
-├── database/schema.sql
-├── database/seed.sql
-├── demo Video/                 # Place the final 2–3 minute demo video here
+C:\xampp\htdocs\
+```
+
+**Step 3: Start XAMPP**
+
+Open the XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
+**Step 4: Create and import the database**
+
+1. Open `http://localhost/phpmyadmin/`.
+2. Select the Import option.
+3. Import `database/schema.sql`.
+4. Optionally import `database/seed.sql` to insert demonstration records.
+
+> **Note:** These SQL files are intended for a fresh setup. Back up existing data before importing into an existing database.
+
+**Step 5: Configure the database connection**
+
+Open:
+
+```text
+config/database.php
+```
+
+Check the database connection settings.
+
+Default local XAMPP configuration:
+
+| Setting | Default value |
+|---|---|
+| Host | `127.0.0.1` |
+| Port | `3306` |
+| Database | `orphanage_system_db` |
+| Username | `root` |
+| Password | Empty |
+
+Change these values if your local environment uses different settings.
+
+**Step 6: Open the application**
+
+Visit:
+
+```text
+http://localhost/BIT-Y3-G2-224001590-OrphanageSystem/public/
+```
+
+**Step 7: Register and log in**
+
+- Register the first account.
+- The first registered account becomes the Main Administrator.
+- Log in to access the application dashboard and available features.
+
+## 🗂️ 7. Project Structure
+
+The project follows an MVC-style organisation, separating application configuration, controllers, models, views, and public assets.
+
+```text
+BIT-Y3-G2-224001590-OrphanageSystem/
+│
+├── config/
+│   └── database.php
+│
+├── database/
+│   ├── schema.sql
+│   └── seed.sql
+│
+├── demo_Video/
+│   └── CareBridge-Demo.mp4
+│
 ├── docs/
 │   ├── TEST-PLAN.md
 │   ├── PROJECT-REVIEW-GUIDE.md
@@ -56,94 +206,223 @@ BIT-Y3-G2-224001590-OrphanageManagementSystem/
 │       ├── 05-CRUD/
 │       ├── 06-api-ajax/
 │       └── 07-security/
+│
 ├── public/
 │   ├── index.php
-│   └── assets/{css,images,js}/
+│   └── assets/
+│       ├── css/
+│       ├── images/
+│       └── js/
+│
 ├── src/
 │   ├── Controllers/
 │   ├── Core/
 │   ├── Models/
 │   └── Views/
+│
 ├── README.md
 └── test_db.php
 ```
 
-## 6. Database design
+## 🗄️ 8. Database Design
 
-The database `orphanage_system_db` contains **four domain entities**—`children`, `sponsors`, `donations` and `users` (the authentication/account entity). The database design/evidence materials also distinguish the four operational domain tables from the users authentication table in the project brief; inspect `database/schema.sql` for the exact implemented schema.
+The application uses a MySQL database named:
 
-| Table | Primary key | Purpose |
+```text
+orphanage_system_db
+```
+
+The database contains four main operational domain tables and one authentication/account table.
+
+| Table | Primary Key | Description |
 |---|---|---|
-| `children` | `child_id` | Child details and admission information |
-| `sponsors` | `sponsor_id` | Sponsor contact details |
-| `donations` | `donation_id` | Donation details and links to sponsors/children |
-| `users` | `user_id` | Login accounts, password hashes, roles and account status |
+| `children` | `child_id` | Stores children's details and admission information. |
+| `sponsors` | `sponsor_id` | Stores sponsor contact information. |
+| `donations` | `donation_id` | Stores donation records and related references. |
+| `users` | `user_id` | Stores user accounts, password hashes, roles and account status. |
 
-Relationships:
+### Database Relationships
 
-- `donations.sponsor_id` references `sponsors.sponsor_id` (required relationship).
-- `donations.child_id` references `children.child_id` (nullable relationship).
-- Deleting a sponsor with related donations is restricted (`ON DELETE RESTRICT`).
-- Deleting a child sets the related donation's `child_id` to `NULL` (`ON DELETE SET NULL`).
+- Each donation references a sponsor through `donations.sponsor_id`.
+- A donation can optionally reference a child through `donations.child_id`.
+- Deleting a sponsor with related donations is restricted using `ON DELETE RESTRICT`.
+- Deleting a child sets the related donation's `child_id` to `NULL` using `ON DELETE SET NULL`.
 - Foreign-key updates use `ON UPDATE CASCADE`.
 
-The schema uses InnoDB, primary keys, a unique email constraint on users, and foreign keys. The normalization evidence is in `docs/evidence/04-3NF/`; the SQL schema is the authoritative definition of the implemented tables and constraints. The `users` table is not linked by a foreign key to the domain tables in the current schema; it is used for authentication and access control.
+### Database Design Considerations
 
-## 7. Main functionality
+The database implementation includes:
 
-- **Authentication:** first-admin registration, login, logout, password hashing and verification, session handling and role checks.
-- **Dashboard:** summary counts, donation totals and visual summaries.
-- **Children:** create, list, update, delete and live search.
-- **Sponsors:** create, list, update, delete (subject to linked-donation restrictions) and live search.
-- **Donations:** create, list, update, delete and live search.
-- **User management:** administrator functions for managing staff/admin accounts.
+- Primary key constraints.
+- Foreign key relationships.
+- A unique email constraint for user accounts.
+- InnoDB storage engine.
+- Referential integrity.
+- Database normalisation evidence.
 
-## 8. Routes and JSON endpoints
+The `users` table supports authentication and access control and is not directly linked to the operational domain tables through foreign keys in the current schema.
 
-The front controller is `public/index.php`; routes use the `route` query parameter. Main routes include `home`, `login`, `register`, `logout`, `dashboard`, `children`, `sponsors`, `donations`, `users` and `profile`.
+For the exact implemented database structure and constraints, refer to:
 
-Authenticated JSON search endpoints:
+```text
+database/schema.sql
+```
 
-- `api/children-search`
-- `api/sponsors-search`
-- `api/donations-search`
+Normalisation documentation and supporting evidence are available in:
 
-The browser-side search requests use Fetch and the PHP API returns JSON. The corresponding screenshots are in `docs/evidence/06-api-ajax/`.
+```text
+docs/evidence/04-3NF/
+```
 
-## 9. Security controls
+## 🔗 9. Application Routes and API Endpoints
 
-The source code includes:
+The application uses `public/index.php` as its front controller. Routes are handled through the `route` query parameter.
 
-- `password_hash()` for storing password hashes and `password_verify()` for login verification.
-- PDO prepared statements for parameterised database queries.
-- `htmlspecialchars()` through the shared escaping helper for HTML output.
-- CSRF tokens and server-side token verification for protected POST operations.
-- Server-side form validation.
-- Authentication checks for protected routes and role-based authorisation.
-- Session handling, including a 15-minute inactivity timeout.
+### Main Application Routes
 
-Supporting screenshots are stored in `docs/evidence/07-security/`. Source code can be inspected in `src/Core/helpers.php`, `src/Controllers/`, and `src/Models/`.
+| Route | Function |
+|---|---|
+| `home` | Application home page |
+| `login` | User login |
+| `register` | User registration |
+| `logout` | User logout |
+| `dashboard` | Main dashboard |
+| `children` | Children management |
+| `sponsors` | Sponsor management |
+| `donations` | Donation management |
+| `users` | User management |
+| `profile` | User profile |
 
-## 10. Test plan and evidence
+### JSON Search Endpoints
 
-The test plan is `docs/TEST-PLAN.md`. It contains functional, validation, API, security and responsive test cases. Screenshots are organised by topic under `docs/evidence/`. A screenshot is supporting evidence; the test status should be recorded as passed only after the corresponding behaviour has actually been executed and checked.
+The application provides authenticated search endpoints:
 
-See `docs/PROJECT-REVIEW-GUIDE.md` for a guided route through the source code, evidence folders and demonstration video location.
+```text
+api/children-search
+api/sponsors-search
+api/donations-search
+```
 
-## 11. Demonstration video
+These endpoints receive search requests from the frontend using JavaScript Fetch API and return matching results in JSON format.
 
-The expected demonstration is **2–3 minutes**. Save the recorded video inside the project folder `demo Video/`. Suggested filename: `CareBridge-Demo.mp4`.
+Supporting screenshots are available in:
 
-The supplied ZIP currently contains the `demo Video/` folder but no video file. After recording, put the video in that folder and confirm it appears in the final ZIP/repository. The project review guide explains what the video should show.
+```text
+docs/evidence/06-api-ajax/
+```
 
-## 12. Possible future improvements
+## 🔒 10. Security Implementation
 
-- Donation reports and export to PDF/Excel
-- Email notifications
-- Online donation payment integration
-- Automated backup and recovery
-- Deployment to secure production hosting
+Security is an important part of the CareBridge application.
 
-## 13. Conclusion
+The source code includes the following security controls:
 
-CareBridge demonstrates a PHP/MySQL orphanage management application with relational database design, CRUD workflows, asynchronous search, authentication and common web security controls.
+| Security Control | Implementation |
+|---|---|
+| Password Security | `password_hash()` and `password_verify()` |
+| SQL Injection Prevention | PDO prepared statements |
+| Output Protection | `htmlspecialchars()` through a shared escaping helper |
+| CSRF Protection | CSRF tokens and server-side verification |
+| Input Validation | Server-side form validation |
+| Authentication | Session-based authentication |
+| Authorisation | Role-based access checks |
+| Session Security | 15-minute inactivity timeout |
+
+Relevant implementation files include:
+
+```text
+src/Core/helpers.php
+src/Controllers/
+src/Models/
+```
+
+Security screenshots and supporting evidence are available in:
+
+```text
+docs/evidence/07-security/
+```
+
+## 🧪 11. Testing and Project Evidence
+
+The project includes a test plan covering important application functionalities and security requirements.
+
+The test plan is available at:
+
+```text
+docs/TEST-PLAN.md
+```
+
+It covers:
+
+- Functional testing.
+- Form validation.
+- CRUD operations.
+- API and asynchronous search testing.
+- Authentication and authorisation.
+- Security testing.
+- Responsive interface testing.
+
+Supporting screenshots are organised in:
+
+```text
+docs/evidence/
+```
+
+For a guided explanation of the source code, project evidence, and demonstration, refer to:
+
+```text
+docs/PROJECT-REVIEW-GUIDE.md
+```
+
+Test cases should only be marked as passed after the corresponding functionality has actually been executed and verified.
+
+## 🎥 12. Project Demonstration
+
+A demonstration video is included in the repository.
+
+**Video location:**
+
+```text
+demo_Video/CareBridge-Demo.mp4
+```
+
+The demonstration presents the application and its main functionalities, including authentication, dashboard navigation, and management operations.
+
+## 🔮 13. Future Improvements
+
+Possible enhancements for future versions include:
+
+- Generation of detailed donation reports.
+- Exporting reports to PDF and Excel.
+- Email notifications for important activities.
+- Online donation payment integration.
+- Automated database backup and recovery.
+- Deployment to secure production hosting.
+- Additional reporting and analytics features.
+
+## 🎯 14. Project Conclusion
+
+CareBridge demonstrates the development of a web-based Orphanage Management System using PHP and MySQL.
+
+The project brings together relational database design, authentication, role-based access control, CRUD operations, asynchronous search, and common web security practices in one application.
+
+It provides practical experience in backend development, database management, frontend development, application architecture, and software engineering.
+
+---
+
+## 👩‍💻 15. Developer
+
+**Nishyirimbere Adelphine**
+
+Business Information Technology Student  
+University of Rwanda
+
+**GitHub:** [Adelphine-ade](https://github.com/Adelphine-ade)
+
+**Project Repository:** [CareBridge – Orphanage Management System](https://github.com/Adelphine-ade/BIT-Y3-G2-224001590-OrphanageSystem)
+
+---
+
+<p align="center">
+  **CareBridge – Connecting Care, Building Hope.** 🌉
+</p>
