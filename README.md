@@ -6,14 +6,6 @@
   Built with PHP, MySQL, HTML, CSS and JavaScript
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-</p>
-
 ---
 
 ## 📌 1. Project Information
@@ -378,15 +370,23 @@ Test cases should only be marked as passed after the corresponding functionality
 
 ## 🎥 12. Project Demonstration
 
-A demonstration video is included in the repository.
+A video demonstration of the CareBridge – Orphanage Management System is available on YouTube.
 
-**Video location:**
+The demonstration presents the application's main functionalities, including authentication, dashboard navigation, children management, sponsor management, donation management, and other system features.
+
+**Watch the Project Demonstration:**
+
+[Click here to watch the CareBridge Demo](https://www.youtube.com/watch?v=Aifq_npdK5g)
+
+**Video Access:** Unlisted (YouTube)
+
+The video is shared through an unlisted YouTube link for project evaluation purposes.
+
+**Local video file:**
 
 ```text
 demo_Video/CareBridge-Demo.mp4
 ```
-
-The demonstration presents the application and its main functionalities, including authentication, dashboard navigation, and management operations.
 
 ## 🔮 13. Future Improvements
 
